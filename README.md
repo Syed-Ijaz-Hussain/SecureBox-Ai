@@ -138,9 +138,13 @@ Add genuine screenshots of the running application here when the interface is re
 
 SecureBoxAI is intended for defensive cybersecurity education and research. File-analysis results can produce false positives or false negatives. A clean result does not guarantee that a file is safe.
 
+## Repository Contents
+
+The repository currently includes a ZIP archive (`securebox-ai.zip`), a project image (`securebox_physical_integration.png`), this README, and an MIT license. The archive should be inspected to confirm the exact source files, dependencies, and run instructions before publishing setup steps.
+
 ## License
 
-No license is currently specified in this README. Add a license only after choosing the terms under which the project may be reused and redistributed.
+This repository includes an [MIT License](LICENSE).
 
 ---
 
